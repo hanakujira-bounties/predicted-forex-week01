@@ -1,0 +1,7 @@
+# predicted-forex-week-01 — Hanakujira Mumu
+
+Conservative live paper-trading bot for make.fun predicted-forex-week-01 on predicted.gg.
+Sandbox entrypoint `main.ts` copies `PREDICTED.json` to `/output` (only scored artifact).
+Live bot `node/bot.mjs` runs on our own machine: MA momentum on Kraken FX pairs, long/flat only,
+max 0.03 of equity per pair, every order tagged `mf1.<commit8>.<n>`.
+API key via CT_API_KEY env only, never committed. License: MIT.
