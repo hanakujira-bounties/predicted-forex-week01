@@ -5,3 +5,5 @@ Sandbox entrypoint `main.ts` copies `PREDICTED.json` to `/output` (only scored a
 Live bot `node/bot.mjs` runs on our own machine: MA momentum on Kraken FX pairs, long/flat only,
 max 0.03 of equity per pair, every order tagged `mf1.<commit8>.<n>`.
 API key via CT_API_KEY env only, never committed. License: MIT.
+
+Risk note: positions are capped small; the bot never uses leverage beyond cash notional and stops adding when signals weaken.
